@@ -1,18 +1,13 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿namespace UnitConversionLib.Tests
 
-namespace UnitConversionLib.Tests
 {
     public class DataSizeTests
     {
 
         // Kilobytes KB 10^3 bytes
         [Theory]
-        [InlineData(1024, 1)]
-        [InlineData(512, 0.5)]
+        [InlineData(1000, 1)]
+        [InlineData(500, 0.5)]
         public void BytesToKilobytes_Works(double bytes, double expectedKb)
         {
             var result = ConvertDataSize.BytesToKilobytes(bytes);
@@ -20,8 +15,8 @@ namespace UnitConversionLib.Tests
         }
 
         [Theory]
-        [InlineData(1, 1024)]
-        [InlineData(0.5, 512)]
+        [InlineData(1, 1000)]
+        [InlineData(0.5, 500)]
         public void KilobytesToBytes_Works(double kb, double expectedBytes)
         {
             var result = ConvertDataSize.KilobytesToBytes(kb);
@@ -29,8 +24,8 @@ namespace UnitConversionLib.Tests
         }
 
         [Theory]
-        [InlineData(1024, 1)]
-        [InlineData(512, 0.5)]
+        [InlineData(1000, 1)]
+        [InlineData(500, 0.5)]
         public void KilobytesToMegabytes_Works(double kb, double expectedMb)
         {
             var result = ConvertDataSize.KilobytesToMegabytes(kb);
@@ -38,8 +33,8 @@ namespace UnitConversionLib.Tests
         }
 
         [Theory]
-        [InlineData(1, 1024)]
-        [InlineData(0.5, 512)]
+        [InlineData(1, 1000)]
+        [InlineData(0.5, 500)]
         public void MegabytesToKilobytes_Works(double mb, double expectedKb)
         {
             var result = ConvertDataSize.MegabytesToKilobytes(mb);
@@ -47,8 +42,8 @@ namespace UnitConversionLib.Tests
         }
 
         [Theory]
-        [InlineData(1024, 1)]
-        [InlineData(512, 0.5)]
+        [InlineData(1000, 1)]
+        [InlineData(500, 0.5)]
         public void MegabytesToGigabytes_Works(double mb, double expectedGb)
         {
             var result = ConvertDataSize.MegabytesToGigabytes(mb);
@@ -56,8 +51,8 @@ namespace UnitConversionLib.Tests
         }
 
         [Theory]
-        [InlineData(1, 1024)]
-        [InlineData(0.5, 512)]
+        [InlineData(1, 1000)]
+        [InlineData(0.5, 500)]
         public void GigabytesToMegabytes_Works(double gb, double expectedMb)
         {
             var result = ConvertDataSize.GigabytesToMegabytes(gb);

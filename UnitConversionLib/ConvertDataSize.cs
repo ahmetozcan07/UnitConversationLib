@@ -1,25 +1,19 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-namespace UnitConversionLib
+﻿namespace UnitConversionLib
 {
     public class ConvertDataSize
     {
-        // 10^3
-        public static double BytesToKilobytes(double bytes) => bytes / 1024;
-        public static double KilobytesToBytes(double kilobytes) => kilobytes * 1024;
+        // powers of 10
+        public static double BytesToKilobytes(double bytes) => bytes / 1000;
+        public static double KilobytesToBytes(double kilobytes) => kilobytes * 1000;
 
-        public static double KilobytesToMegabytes(double kilobytes) => kilobytes / 1024;
-        public static double MegabytesToKilobytes(double megabytes) => megabytes * 1024;
+        public static double KilobytesToMegabytes(double kilobytes) => kilobytes / 1000;
+        public static double MegabytesToKilobytes(double megabytes) => megabytes * 1000;
 
-        public static double MegabytesToGigabytes(double kilobytes) => kilobytes / 1024;
-        public static double GigabytesToMegabytes(double gigabytes) => gigabytes * 1024;
+        public static double MegabytesToGigabytes(double megabytes) => megabytes / 1000;
+        public static double GigabytesToMegabytes(double gigabytes) => gigabytes * 1000;
 
 
-        // 2^10
+        // powers of 2
         public static double BytesToKiB(double bytes) => bytes / 1024;
         public static double KiBToBytes(double kiB) => kiB * 1024;
 

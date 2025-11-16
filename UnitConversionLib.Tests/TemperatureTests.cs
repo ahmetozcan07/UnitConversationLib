@@ -1,6 +1,4 @@
-﻿
-
-namespace UnitConversionLib.Tests;
+﻿namespace UnitConversionLib.Tests;
 
 public class TemperatureTests
 {

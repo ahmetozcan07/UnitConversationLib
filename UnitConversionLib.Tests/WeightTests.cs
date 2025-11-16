@@ -1,6 +1,4 @@
-﻿
-
-namespace UnitConversionLib.Tests
+﻿namespace UnitConversionLib.Tests
 {
 
     public class WeightTests
@@ -38,6 +36,24 @@ namespace UnitConversionLib.Tests
         public void GramToKg_Works(double gram, double expectedKg)
         {
             var result = ConvertWeight.GramToKg(gram);
+            Assert.Equal(expectedKg, result, 4);
+        }
+
+        [Theory]
+        [InlineData(1000, 1)]
+        [InlineData(0, 0)]
+        public void MgToGram_Works(double mg, double expectedGram)
+        {
+            var result = ConvertWeight.MgToGram(mg);
+            Assert.Equal(expectedGram, result, 1);
+        }
+
+        [Theory]
+        [InlineData(1, 1000)]
+        [InlineData(2, 2000)]
+        public void GramToMg_Works(double gram, double expectedKg)
+        {
+            var result = ConvertWeight.GramToMg(gram);
             Assert.Equal(expectedKg, result, 4);
         }
 
